@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" fill="none">
+  <!-- Minimalist juice cup with straw & fruit slice mark matching the reference video -->
+  <path
+    d="M11 13.5H23L21.3 29C21.15 30.15 20.18 31 19.02 31H14.98C13.82 31 12.85 30.15 12.7 29L11 13.5Z"
+    fill="currentColor"
+  />
+  <!-- Lid rim -->
+  <rect x="9.5" y="10.5" width="15" height="2.4" rx="1.2" fill="currentColor" />
+  <!-- Straw -->
+  <path
+    d="M15.2 10.5L13.3 5.2L9.5 4.2"
+    stroke="currentColor"
+    stroke-width="2.1"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <!-- Citrus / Mango slice perched on rim -->
+  <path
+    d="M23.5 11.5C26.5 11.5 29 13.9 29 16.9C29 18.8 27.9 20.5 26.2 21.4L23.5 11.5Z"
+    fill="currentColor"
+    opacity="0.88"
+  />
+  <!-- Leaf accent -->
+  <path
+    d="M20.5 8.2C20.5 5.8 22.8 4.2 25.3 4.8C25.5 7.2 23.2 9 20.5 8.2Z"
+    fill="currentColor"
+  />
+</svg>

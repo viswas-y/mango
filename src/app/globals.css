@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: #f9d010;
+  --color-primary-light: #fbe156;
+  --color-cream: #f5f3e6;
+  --color-ink: #141414;
+  --color-muted: #5c5a50;
+}
+
+html,
+body {
+  background-color: var(--color-cream);
+  color: var(--color-ink);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Smooth GPU-composited wave animation fallback & helpers */
+.gpu-layer {
+  will-change: transform, opacity;
+  transform: translateZ(0);
+}
+
+/* Mockup showcase pastel backdrop (peach, mint, light blue blur) */
+.mockup-backdrop {
+  background:
+    radial-gradient(circle at 18% 22%, rgba(196, 224, 240, 0.92) 0%, rgba(196, 224, 240, 0) 52%),
+    radial-gradient(circle at 82% 24%, rgba(250, 212, 168, 0.92) 0%, rgba(250, 212, 168, 0) 50%),
+    radial-gradient(circle at 52% 84%, rgba(202, 236, 214, 0.78) 0%, rgba(202, 236, 214, 0) 54%),
+    linear-gradient(135deg, #dce8ee 0%, #f5e2cf 50%, #e4ebe6 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-spin-slow {
+    animation: none !important;
+  }
+}
